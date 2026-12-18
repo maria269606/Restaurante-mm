@@ -1,4 +1,4 @@
-# Restaurante-mm
+# restaurante-modular-POO
 # Sistema Básico de Gestión de Restaurante (`restaurante_app`)
 
 **Autor:** Maria Eugenia Palacios Veliz  
